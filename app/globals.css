@@ -1,68 +1,278 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+/* ========================================
+   MISSION 2027 — PERSONAL DESIGN SYSTEM
+   ======================================== */
 
-@layer base {
-  :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-    --radius: 0.5rem;
-  }
-  .dark {
-    --background: 0 0% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 9%;
-    --secondary: 0 0% 14.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 0 0% 14.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14.9%;
-    --input: 0 0% 14.9%;
-    --ring: 0 0% 83.1%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
-  }
+:root {
+  --mission-background: #f5f4ef;
+  --mission-surface: #ffffff;
+  --mission-forest: #183c35;
+  --mission-teal: #287d71;
+  --mission-teal-light: #e2efea;
+  --mission-ink: #20332d;
+  --mission-muted: #64736c;
+  --mission-border: #dfe5dd;
+  --mission-terra: #a34f34;
 }
 
-@layer base {
-  * {
-    @apply border-border;
+body {
+  background: var(--mission-background);
+  color: var(--mission-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-\[\#0a0f1c\] {
+  background-color: var(--mission-background) !important;
+  color: var(--mission-ink) !important;
+}
+
+.bg-\[\#0d1422\] {
+  background-color: var(--mission-forest) !important;
+  color: #ffffff !important;
+}
+
+.bg-\[\#111827\],
+.bg-\[\#0b1220\] {
+  background-color: var(--mission-surface) !important;
+  color: var(--mission-ink) !important;
+}
+
+.border-slate-800,
+.border-slate-700 {
+  border-color: var(--mission-border) !important;
+}
+
+.text-white,
+.text-slate-100,
+.text-slate-200,
+.text-slate-300 {
+  color: var(--mission-ink) !important;
+}
+
+.text-slate-400,
+.text-slate-500 {
+  color: var(--mission-muted) !important;
+}
+
+.text-blue-300,
+.text-blue-400 {
+  color: var(--mission-teal) !important;
+}
+
+.bg-blue-600 {
+  background-color: var(--mission-teal) !important;
+  color: #ffffff !important;
+}
+
+.bg-blue-600\/15 {
+  background-color: var(--mission-teal-light) !important;
+  color: var(--mission-forest) !important;
+}
+
+.bg-slate-800 {
+  background-color: #e6ebe6 !important;
+  color: var(--mission-ink) !important;
+}
+
+.bg-gradient-to-br {
+  background: #e4ede6 !important;
+  border-color: #ccdcd0 !important;
+}
+
+.text-emerald-400 {
+  color: #1f675a !important;
+}
+
+.text-red-400 {
+  color: var(--mission-terra) !important;
+}
+
+.ring-blue-500 {
+  --tw-ring-color: var(--mission-teal) !important;
+}
+
+.rounded-2xl {
+  border-radius: 14px !important;
+}
+
+.rounded-xl {
+  border-radius: 9px !important;
+}
+
+aside.fixed {
+  border-color: var(--mission-forest) !important;
+}
+
+aside.fixed h1,
+aside.fixed .font-bold,
+aside.fixed .font-semibold {
+  color: #ffffff !important;
+}
+
+aside.fixed .text-slate-400,
+aside.fixed .text-slate-500,
+aside.fixed .text-blue-400 {
+  color: #c5d9d0 !important;
+}
+
+aside.fixed .bg-\[\#111827\] {
+  background: #23483f !important;
+  border-color: #3c6258 !important;
+}
+
+aside.fixed nav button {
+  color: #dce8e2 !important;
+}
+
+aside.fixed nav button.bg-blue-600\/15 {
+  background: #355e52 !important;
+  color: #ffffff !important;
+}
+
+aside.fixed button {
+  border-color: #628177 !important;
+  color: #ffffff !important;
+}
+
+aside.fixed nav button:hover {
+  background: #355e52 !important;
+}
+
+.bg-blue-600:hover {
+  background: #20685e !important;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  background: #ffffff !important;
+  color: var(--mission-ink) !important;
+  border-color: #cbd6cd !important;
+  color-scheme: light;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64736c !important;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--mission-teal);
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #287d71 !important;
+  outline-offset: 3px;
+}
+
+aside button:focus-visible {
+  outline-color: #dce8e2 !important;
+}
+
+main h2 {
+  letter-spacing: -0.035em;
+}
+
+main h3 {
+  letter-spacing: -0.015em;
+}
+
+main header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--mission-border);
+}
+
+main section {
+  box-shadow: none;
+}
+
+main .text-3xl {
+  font-weight: 650;
+  letter-spacing: -0.045em;
+}
+
+main .bg-\[\#111827\] {
+  box-shadow: 0 2px 6px rgb(24 60 53 / 3%);
+}
+
+main .hover\:bg-slate-800:hover {
+  background-color: #e4ede6 !important;
+}
+
+main .hover\:bg-blue-500:hover {
+  background-color: #20685e !important;
+}
+
+summary {
+  padding: 5px 0;
+}
+
+::selection {
+  background: #c4e0d6;
+  color: var(--mission-forest);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #aebeb2;
+  border-radius: 12px;
+}
+
+@media (max-width: 640px) {
+  main {
+    font-size: 15px;
   }
-  body {
-    @apply bg-background text-foreground;
+
+  main header {
+    padding-bottom: 16px;
+  }
+
+  button,
+  select {
+    min-height: 44px;
+  }
+
+  input:not([type="checkbox"]),
+  textarea {
+    font-size: 16px !important;
+  }
+
+  main .rounded-2xl {
+    padding: 16px;
+  }
+
+  main .text-3xl {
+    font-size: 26px;
+  }
+
+  input[type="checkbox"] {
+    min-width: 22px;
+    min-height: 22px;
   }
 }
