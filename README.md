@@ -1,110 +1,224 @@
-<a href="https://demo-nextjs-with-supabase.vercel.app/">
-  <img alt="Next.js and Supabase Starter Kit - the fastest way to build apps with Next.js and Supabase" src="https://demo-nextjs-with-supabase.vercel.app/opengraph-image.png">
-  <h1 align="center">Next.js and Supabase Starter Kit</h1>
-</a>
+# Mission 2027
 
-<p align="center">
- The fastest way to build apps with Next.js and Supabase
-</p>
+An AI-powered learning and career development dashboard
+designed to track engineering skills, practical projects,
+and professional milestones.
 
-<p align="center">
-  <a href="#features"><strong>Features</strong></a> ·
-  <a href="#demo"><strong>Demo</strong></a> ·
-  <a href="#deploy-to-vercel"><strong>Deploy to Vercel</strong></a> ·
-  <a href="#clone-and-run-locally"><strong>Clone and run locally</strong></a> ·
-  <a href="#feedback-and-issues"><strong>Feedback and issues</strong></a>
-  <a href="#more-supabase-examples"><strong>More Examples</strong></a>
-</p>
-<br/>
+Built with Next.js, TypeScript, Supabase, and Google Gemini.
 
-## Features
+## Overview
 
-- Works across the entire [Next.js](https://nextjs.org) stack
-  - App Router
-  - Pages Router
-  - Proxy
-  - Client
-  - Server
-  - It just works!
-- supabase-ssr. A package to configure Supabase Auth to use cookies
-- Password-based authentication block installed via the [Supabase UI Library](https://supabase.com/ui/docs/nextjs/password-based-auth)
-- Styling with [Tailwind CSS](https://tailwindcss.com)
-- Components with [shadcn/ui](https://ui.shadcn.com/)
-- Optional deployment with [Supabase Vercel Integration and Vercel deploy](#deploy-your-own)
-  - Environment variables automatically assigned to Vercel project
+Mission 2027 transforms a structured engineering roadmap
+into an interactive, measurable learning experience.
 
-## Demo
+The application combines traditional task management
+with natural-language AI processing, allowing users to
+describe their daily activities and receive intelligent
+progress suggestions.
 
-You can view a fully working demo at [demo-nextjs-with-supabase.vercel.app](https://demo-nextjs-with-supabase.vercel.app/).
+## Dashboard
 
-## Deploy to Vercel
+![Mission 2027 Dashboard](docs/screenshots/overview.png)
 
-Vercel deployment will guide you through creating a Supabase account and project.
+## AI-Powered Check-in
 
-After installation of the Supabase integration, all relevant environment variables will be assigned to the project so the deployment is fully functioning.
+![AI Check-in](docs/screenshots/ai-checkin.png)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fnext.js%2Ftree%2Fcanary%2Fexamples%2Fwith-supabase&project-name=nextjs-with-supabase&repository-name=nextjs-with-supabase&demo-title=nextjs-with-supabase&demo-description=This+starter+configures+Supabase+Auth+to+use+cookies%2C+making+the+user%27s+session+available+throughout+the+entire+Next.js+app+-+Client+Components%2C+Server+Components%2C+Route+Handlers%2C+Server+Actions+and+Middleware.&demo-url=https%3A%2F%2Fdemo-nextjs-with-supabase.vercel.app%2F&external-id=https%3A%2F%2Fgithub.com%2Fvercel%2Fnext.js%2Ftree%2Fcanary%2Fexamples%2Fwith-supabase&demo-image=https%3A%2F%2Fdemo-nextjs-with-supabase.vercel.app%2Fopengraph-image.png)
+The Gemini integration interprets natural-language learning
+summaries and matches them against predefined objectives.
 
-The above will also clone the Starter kit to your GitHub, you can clone that locally and develop locally.
+The system generates structured suggestions for:
 
-If you wish to just develop locally and not deploy to Vercel, [follow the steps below](#clone-and-run-locally).
+- Task completion
+- Learning progress
+- Study-time tracking
+- Project status
+- Learning journal entries
+- Challenges and blockers
 
-## Clone and run locally
+Users review and approve suggestions before they are
+committed to the database.
 
-1. You'll first need a Supabase project which can be made [via the Supabase dashboard](https://database.new)
+## Engineering Roadmap
 
-2. Create a Next.js app using the Supabase Starter template npx command
+![Engineering Roadmap](docs/screenshots/roadmap.png)
 
-   ```bash
-   npx create-next-app --example with-supabase with-supabase-app
-   ```
+The application includes 193 learning objectives across
+seven engineering phases:
 
-   ```bash
-   yarn create next-app --example with-supabase with-supabase-app
-   ```
+| Phase | Focus |
+|---|---|
+| 1 | Workflow automation with n8n |
+| 2 | Programming and databases |
+| 3 | Agentic AI |
+| 4 | Retrieval-Augmented Generation |
+| 5 | Production engineering |
+| 6 | Forward Deployed Engineering |
+| 7 | Portfolio and career preparation |
 
-   ```bash
-   pnpm create next-app --example with-supabase with-supabase-app
-   ```
+## Key Features
 
-3. Use `cd` to change into the app's directory
+- AI-assisted progress tracking
+- Roadmap and milestone management
+- Calendar-based task management
+- Daily study-time tracking
+- Learning journal
+- Practical project management
+- Weekly progress reviews
+- Responsive desktop and mobile interface
+- Cloud-synchronized data
+- Secure user authentication
+- Database-level access control
+- Human-in-the-loop AI approval
 
-   ```bash
-   cd with-supabase-app
-   ```
+## Technology Stack
 
-4. Rename `.env.example` to `.env.local` and update the following:
+| Technology | Purpose |
+|---|---|
+| Next.js | Full-stack web application |
+| TypeScript | Type-safe application development |
+| Tailwind CSS | Responsive user interface |
+| Supabase | PostgreSQL database and authentication |
+| Google Gemini | Structured AI analysis |
+| GitHub | Version control |
+| Vercel | Deployment platform |
 
-```env
-NEXT_PUBLIC_SUPABASE_URL=[INSERT SUPABASE PROJECT URL]
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=[INSERT SUPABASE PROJECT API PUBLISHABLE OR ANON KEY]
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[User Interface] --> B[Next.js Application]
+    B --> C[Supabase Authentication]
+    B --> D[AI Check-in API]
+    D --> E[Google Gemini API]
+    E --> F[Structured Suggestions]
+    F --> G[Validation and Review]
+    G --> H[User Approval]
+    H --> I[Supabase PostgreSQL]
+    I --> A
 ```
 
-> [!NOTE]
-> This example uses `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, which refers to Supabase's new **publishable** key format.
-> Both legacy **anon** keys and new **publishable** keys can be used with this variable name during the transition period. Supabase's dashboard may show `NEXT_PUBLIC_SUPABASE_ANON_KEY`; its value can be used in this example.
-> See the [full announcement](https://github.com/orgs/supabase/discussions/29260) for more information.
+## AI Engineering Approach
 
-Both `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` can be found in [your Supabase project's API settings](https://supabase.com/dashboard/project/_?showConnect=true)
+The AI integration follows a controlled workflow:
 
-5. You can now run the Next.js local development server:
+1. Receive a non-confidential learning summary.
+2. Verify the authenticated user.
+3. Provide relevant roadmap objectives to Gemini.
+4. Generate structured JSON suggestions.
+5. Validate task identifiers and supporting evidence.
+6. Present suggested changes for human approval.
+7. Persist approved updates to PostgreSQL.
 
-   ```bash
-   npm run dev
-   ```
+The language model does not receive direct database
+write access.
 
-   The starter kit should now be running on [localhost:3000](http://localhost:3000/).
+## Security
 
-6. This template comes with the default shadcn/ui style initialized. If you instead want other ui.shadcn styles, delete `components.json` and [re-install shadcn/ui](https://ui.shadcn.com/docs/installation/next)
+- Supabase authentication
+- Row Level Security policies
+- User-owned database records
+- Server-side Gemini API integration
+- Owner-restricted AI endpoint
+- Environment-based secret management
+- Validation of AI-generated suggestions
+- Human approval before AI-suggested updates
 
-> Check out [the docs for Local Development](https://supabase.com/docs/guides/getting-started/local-development) to also run Supabase locally.
+Sensitive environment variables are excluded from
+version control.
 
-## Feedback and issues
+## Database Structure
 
-Please file feedback and issues over on the [Supabase GitHub org](https://github.com/supabase/supabase/issues/new/choose).
+The application uses three primary tables:
 
-## More Supabase examples
+| Table | Responsibility |
+|---|---|
+| mission_tasks | Learning objectives and task progress |
+| daily_checkins | Study hours and journal entries |
+| phase_projects | Practical project progress |
 
-- [Next.js Subscription Payments Starter](https://github.com/vercel/nextjs-subscription-payments)
-- [Cookie-based Auth and the Next.js 13 App Router (free course)](https://youtube.com/playlist?list=PL5S4mPUpp4OtMhpnp93EFSo42iQ40XjbF)
-- [Supabase Auth and the Next.js App Router](https://github.com/supabase/supabase/tree/master/examples/auth/nextjs)
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Supabase account
+- Gemini API key
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Sherazalee/mission-2027.git
+cd mission-2027
+npm install
+```
+
+### Environment Configuration
+
+Create a `.env.local` file in the project root.
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+GEMINI_API_KEY=your_gemini_api_key
+MISSION_OWNER_EMAIL=your_login_email
+```
+
+Configure the required Supabase database tables,
+Row Level Security policies, and authentication
+before running the application.
+
+Never commit `.env.local` or private credentials.
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+Visit:
+
+http://localhost:3000
+
+### Production Build
+
+```bash
+npm run build
+```
+
+## Future Improvements
+
+- Public demonstration mode with sample data
+- Progress analytics and learning insights
+- Automated weekly learning reports
+- GitHub activity integration
+- AI-assisted learning recommendations
+- Progressive Web App support
+- Automated integration tests
+- Transactional progress updates
+
+## Project Objective
+
+This project demonstrates practical experience in:
+
+- Full-stack development
+- LLM API integration
+- AI-generated structured outputs
+- Database design
+- Authentication and authorization
+- Human-in-the-loop AI systems
+- Responsive application development
+
+## Developer
+
+**Sheraz Ali**
+
+IT Graduate | SEO Strategist | Aspiring AI Solutions Engineer
+
+[GitHub Profile](https://github.com/Sherazalee)
+
+---
+
+Built as part of a structured journey toward
+Forward Deployed Engineering.
