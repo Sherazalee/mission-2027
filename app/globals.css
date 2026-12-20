@@ -1,48 +1,48 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-/* ========================================
-   MISSION 2027 — PERSONAL DESIGN SYSTEM
-   ======================================== */
+
+/* Mission 2027 — Premium Design System */
 
 :root {
-  --mission-background: #f5f4ef;
+  --mission-background: #f6f4ef;
   --mission-surface: #ffffff;
-  --mission-forest: #183c35;
-  --mission-teal: #287d71;
-  --mission-teal-light: #e2efea;
-  --mission-ink: #20332d;
-  --mission-muted: #64736c;
-  --mission-border: #dfe5dd;
-  --mission-terra: #a34f34;
+  --mission-forest: #193c35;
+  --mission-forest-light: #23483f;
+  --mission-gold: #d8bc83;
+  --mission-teal: #226b5c;
+  --mission-teal-light: #e3eee8;
+  --mission-ink: #22342e;
+  --mission-muted: #5d6d65;
+  --mission-border: #dce3da;
+  --mission-danger: #a34f34;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--mission-background);
   color: var(--mission-ink);
+  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
-.bg-\[\#0a0f1c\] {
-  background-color: var(--mission-background) !important;
-  color: var(--mission-ink) !important;
-}
+/* Application background */
 
-.bg-\[\#0d1422\] {
-  background-color: var(--mission-forest) !important;
-  color: #ffffff !important;
+.bg-\[\#0a0f1c\] {
+  background: var(--mission-background) !important;
+  color: var(--mission-ink) !important;
 }
 
 .bg-\[\#111827\],
 .bg-\[\#0b1220\] {
-  background-color: var(--mission-surface) !important;
+  background: var(--mission-surface) !important;
   color: var(--mission-ink) !important;
 }
 
-.border-slate-800,
-.border-slate-700 {
-  border-color: var(--mission-border) !important;
-}
+/* Typography */
 
 .text-white,
 .text-slate-100,
@@ -61,51 +61,47 @@ body {
   color: var(--mission-teal) !important;
 }
 
-.bg-blue-600 {
-  background-color: var(--mission-teal) !important;
-  color: #ffffff !important;
-}
-
-.bg-blue-600\/15 {
-  background-color: var(--mission-teal-light) !important;
-  color: var(--mission-forest) !important;
-}
-
-.bg-slate-800 {
-  background-color: #e6ebe6 !important;
-  color: var(--mission-ink) !important;
-}
-
-.bg-gradient-to-br {
-  background: #e4ede6 !important;
-  border-color: #ccdcd0 !important;
-}
-
 .text-emerald-400 {
-  color: #1f675a !important;
+  color: #226b5c !important;
 }
 
 .text-red-400 {
-  color: var(--mission-terra) !important;
+  color: var(--mission-danger) !important;
 }
 
-.ring-blue-500 {
-  --tw-ring-color: var(--mission-teal) !important;
+main h2 {
+  letter-spacing: -0.045em;
+  font-weight: 700;
 }
 
-.rounded-2xl {
-  border-radius: 14px !important;
+main h3 {
+  letter-spacing: -0.02em;
 }
 
-.rounded-xl {
-  border-radius: 9px !important;
+main .text-3xl {
+  letter-spacing: -0.055em;
+  font-weight: 700;
+}
+
+/* Premium sidebar */
+
+.bg-\[\#0d1422\] {
+  background: var(--mission-forest) !important;
+  color: #ffffff !important;
 }
 
 aside.fixed {
-  border-color: var(--mission-forest) !important;
+  border: none !important;
 }
 
-aside.fixed h1,
+aside.fixed h1 {
+  color: #ffffff !important;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
 aside.fixed .font-bold,
 aside.fixed .font-semibold {
   color: #ffffff !important;
@@ -114,34 +110,143 @@ aside.fixed .font-semibold {
 aside.fixed .text-slate-400,
 aside.fixed .text-slate-500,
 aside.fixed .text-blue-400 {
-  color: #c5d9d0 !important;
-}
-
-aside.fixed .bg-\[\#111827\] {
-  background: #23483f !important;
-  border-color: #3c6258 !important;
+  color: #c7d8ce !important;
 }
 
 aside.fixed nav button {
   color: #dce8e2 !important;
-}
-
-aside.fixed nav button.bg-blue-600\/15 {
-  background: #355e52 !important;
-  color: #ffffff !important;
-}
-
-aside.fixed button {
-  border-color: #628177 !important;
-  color: #ffffff !important;
+  border: 1px solid transparent;
 }
 
 aside.fixed nav button:hover {
-  background: #355e52 !important;
+  background: #2c5046 !important;
+}
+
+aside.fixed nav button.bg-blue-600\/15 {
+  color: #ffffff !important;
+  background: #32594d !important;
+  border-color: #456c5e;
+  box-shadow: inset 3px 0 0 var(--mission-gold);
+}
+
+aside.fixed .bg-\[\#111827\] {
+  background: var(--mission-forest-light) !important;
+  border-color: #456c5e !important;
+  box-shadow: none !important;
+}
+
+aside.fixed button {
+  border-color: #56776b;
+  color: #ffffff !important;
+}
+
+/* Custom geometric Mission logo */
+
+aside .h-11.w-11,
+main .h-16.w-16 {
+  position: relative;
+  background: var(--mission-forest) !important;
+  border: 1px solid var(--mission-gold) !important;
+  font-size: 0 !important;
+  overflow: hidden;
+}
+
+aside .h-11.w-11::before,
+main .h-16.w-16::before {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 60%;
+  background: var(--mission-gold);
+
+  clip-path: polygon(
+    0% 100%,
+    0% 0%,
+    18% 0%,
+    50% 53%,
+    82% 0%,
+    100% 0%,
+    100% 100%,
+    80% 100%,
+    80% 32%,
+    50% 82%,
+    20% 32%,
+    20% 100%
+  );
+}
+
+aside .h-11.w-11 {
+  width: 46px;
+  height: 46px;
+  border-radius: 11px !important;
+}
+
+/* Cards and borders */
+
+.border-slate-800,
+.border-slate-700 {
+  border-color: var(--mission-border) !important;
+}
+
+.rounded-2xl {
+  border-radius: 16px !important;
+}
+
+.rounded-xl {
+  border-radius: 10px !important;
+}
+
+main .bg-\[\#111827\] {
+  box-shadow: 0 3px 16px rgba(25, 60, 53, 0.035);
+}
+
+main section {
+  transition: border-color 150ms ease;
+}
+
+/* Main feature card */
+
+.bg-gradient-to-br {
+  background: #e5eee6 !important;
+  border: 1px solid #d1dfd3 !important;
+  border-left: 4px solid var(--mission-teal) !important;
+}
+
+.bg-gradient-to-br h2 {
+  color: var(--mission-forest) !important;
+  font-family: Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+/* Buttons */
+
+.bg-blue-600 {
+  background: var(--mission-teal) !important;
+  color: #ffffff !important;
 }
 
 .bg-blue-600:hover {
-  background: #20685e !important;
+  background: #174f44 !important;
+}
+
+.bg-blue-600\/15 {
+  background: var(--mission-teal-light) !important;
+  color: var(--mission-forest) !important;
+}
+
+.bg-slate-800 {
+  background: #e5ebe4 !important;
+  color: var(--mission-ink) !important;
+}
+
+button {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 button,
@@ -151,20 +256,22 @@ textarea {
   font-family: inherit;
 }
 
-button {
-  cursor: pointer;
+main .hover\:bg-slate-800:hover {
+  background: #e6eee7 !important;
 }
 
-button:disabled {
-  cursor: not-allowed;
+main .hover\:bg-blue-500:hover {
+  background: #174f44 !important;
 }
+
+/* Inputs */
 
 input:not([type="checkbox"]),
-select,
-textarea {
+textarea,
+select {
   background: #ffffff !important;
   color: var(--mission-ink) !important;
-  border-color: #cbd6cd !important;
+  border-color: #cbd6cc !important;
   color-scheme: light;
 }
 
@@ -178,61 +285,47 @@ input[type="checkbox"] {
   cursor: pointer;
 }
 
+input:not([type="checkbox"]):focus,
+textarea:focus,
+select:focus {
+  border-color: var(--mission-teal) !important;
+}
+
+/* Accessibility */
+
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible,
 summary:focus-visible {
-  outline: 3px solid #287d71 !important;
+  outline: 3px solid var(--mission-teal) !important;
   outline-offset: 3px;
 }
 
 aside button:focus-visible {
-  outline-color: #dce8e2 !important;
+  outline-color: var(--mission-gold) !important;
 }
 
-main h2 {
-  letter-spacing: -0.035em;
-}
-
-main h3 {
-  letter-spacing: -0.015em;
-}
-
-main header {
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--mission-border);
-}
-
-main section {
-  box-shadow: none;
-}
-
-main .text-3xl {
-  font-weight: 650;
-  letter-spacing: -0.045em;
-}
-
-main .bg-\[\#111827\] {
-  box-shadow: 0 2px 6px rgb(24 60 53 / 3%);
-}
-
-main .hover\:bg-slate-800:hover {
-  background-color: #e4ede6 !important;
-}
-
-main .hover\:bg-blue-500:hover {
-  background-color: #20685e !important;
+.ring-blue-500 {
+  --tw-ring-color: var(--mission-teal) !important;
 }
 
 summary {
-  padding: 5px 0;
+  padding: 7px 0;
 }
 
-::selection {
-  background: #c4e0d6;
+/* Header */
+
+main header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--mission-border);
+}
+
+main header h2 {
   color: var(--mission-forest);
 }
+
+/* Scrollbar */
 
 ::-webkit-scrollbar {
   width: 7px;
@@ -240,9 +333,16 @@ summary {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #aebeb2;
-  border-radius: 12px;
+  background: #adbbb0;
+  border-radius: 10px;
 }
+
+::selection {
+  background: #d8e8dd;
+  color: var(--mission-forest);
+}
+
+/* Mobile experience */
 
 @media (max-width: 640px) {
   main {
@@ -251,6 +351,18 @@ summary {
 
   main header {
     padding-bottom: 16px;
+  }
+
+  main .rounded-2xl {
+    padding: 17px;
+  }
+
+  main .text-3xl {
+    font-size: 27px;
+  }
+
+  main .bg-gradient-to-br h2 {
+    font-size: 30px;
   }
 
   button,
@@ -263,16 +375,23 @@ summary {
     font-size: 16px !important;
   }
 
-  main .rounded-2xl {
-    padding: 16px;
-  }
-
-  main .text-3xl {
-    font-size: 26px;
-  }
-
   input[type="checkbox"] {
     min-width: 22px;
     min-height: 22px;
+  }
+}
+
+/* Reduced motion support */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
